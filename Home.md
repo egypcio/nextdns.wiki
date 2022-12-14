@@ -94,7 +94,7 @@ For more commands:
 * [DragonFly](Installer)
 * [OpenWRT](OpenWRT)
 * [AsusWRT-Merlin](AsusWRT-Merlin)
-* [pfSense](Installer)
+* [pfSense](pfSense)
 * [Ubiquiti EdgeOS / USG](EdgeOS)
 * [Ubiquiti UnifiOS / UDM](UnifiOS)
 * [VyOS](Installer)
