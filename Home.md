@@ -4,7 +4,7 @@ The CLI is mostly aimed at routers and UNIX based systems, but it is also a grea
 
 # Installation
 
-You will need a NextDNS configuration ID to complete the installation.
+You will need a NextDNS profile ID to complete the installation.
 
 On most platforms, the following command is enough to install NextDNS CLI:
 
@@ -60,14 +60,14 @@ For more commands:
 * Serve from /etc/hosts.
 * Multi upstream healthcheck / fallback.
 * [Conditional forwarder](Split-Horizon) selection based on domain.
-* [Conditional NextDNS configuration ID](Conditional-Configuration) selection based on
+* [Conditional NextDNS profile ID](Conditional-Configuration) selection based on
   client subnet prefix or MAC address.
 * Auto detection of captive portals.
 
 # Advanced Usages
 
 * [Cache Configuration](Cache-Configuration)
-* [Conditional configuration](Conditional-Configuration)
+* [Conditional profile ID](Conditional-Configuration)
 * [Split Horizon](Split-Horizon)
 * [DNSMasq Integration](DNSMasq-Integration)
 
