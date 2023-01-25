@@ -12,7 +12,7 @@ There is a way to cap the maximum TTL allowed for a record in the cache. It will
 
 # Automatic Cache Invalidation
 
-When the upstream used is NextDNS with a custom configuration ID, any change of this configuration will flush the associated cache. This is particularly useful when a whitelist entry is added to workaround a false positive for instance.
+When the upstream used is NextDNS with a custom profile ID, any change of this configuration will flush the associated cache. This is particularly useful when a whitelist entry is added to workaround a false positive for instance.
 
 Although, when installed on a router, the clients themselves can have their own cached entry for this false positive. To workaround this issue, you can instruct NextDNS CLI to rewrite all TTL served to clients into a very low value like 5s. This way, they won't cache entries for more than this delay, and will mainly rely on the CLI's cache.
 
