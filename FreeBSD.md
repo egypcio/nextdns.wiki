@@ -30,7 +30,7 @@ make install
 #### Host mode:
 ```
 nextdns install \
-  -config <your config id> \
+  -profile <your profile id> \
   -report-client-info \
   -auto-activate
 ```
@@ -38,7 +38,7 @@ nextdns install \
 #### Router mode:
 ```
 nextdns install \
-  -config <your config id> \
+  -profile <your profile id> \
   -report-client-info \
   -setup-router
 ```
