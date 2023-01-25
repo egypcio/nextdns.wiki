@@ -31,7 +31,7 @@ sudo apk add nextdns
 For a workstation:
 ```
 sudo nextdns install \
-  -config <your config id> \
+  -profile <your profile id> \
   -report-client-info \
   -auto-activate
 ```
