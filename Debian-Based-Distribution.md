@@ -33,14 +33,14 @@ sudo apt install nextdns
 For a workstation:
 ```
 sudo nextdns install \
-  -config <your config id> \
+  -profile <your profile id> \
   -report-client-info \
   -auto-activate
 ```
 For a router/server:
 ```
 sudo nextdns install \
-  -config <your config id> \
+  -profile <your profile id> \
   -report-client-info \
   -setup-router
 ```
