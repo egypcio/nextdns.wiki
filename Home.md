@@ -60,14 +60,14 @@ For more commands:
 * Serve from /etc/hosts.
 * Multi upstream healthcheck / fallback.
 * [Conditional forwarder](Split-Horizon) selection based on domain.
-* [Conditional NextDNS profile ID](Conditional-Configuration) selection based on
+* [Conditional NextDNS Profile ID](Conditional-Profile) selection based on
   client subnet prefix or MAC address.
 * Auto detection of captive portals.
 
 # Advanced Usages
 
 * [Cache Configuration](Cache-Configuration)
-* [Conditional profile ID](Conditional-Configuration)
+* [Conditional Profile ID](Conditional-Profile)
 * [Split Horizon](Split-Horizon)
 * [DNSMasq Integration](DNSMasq-Integration)
 
