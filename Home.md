@@ -86,6 +86,7 @@ For more commands:
 * [Alpine](Alpine-Linux-Based-Distribution)
 * [Arch Linux](Arch-Linux-Based-Distributions)
 * [Manjaro](Arch-Linux-Based-Distributions)
+* [Nix](Nix)
 * [OpenSUSE](Installer)
 * [Solus](Installer)
 * [FreeBSD](FreeBSD)
