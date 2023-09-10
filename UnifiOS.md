@@ -36,3 +36,19 @@ If the installation fail, please the installer in debug mode and contact us at t
 ```
 sh -c 'DEBUG=1 sh -c "$(curl -sL https://nextdns.io/install)"'
 ```
+
+## Apt error
+
+If you get an apt error as follow:
+
+```
+E: Failed to fetch http://security.debian.org/dists/stretch/updates/main/binary-arm64/Packages  404  Not Found [IP: 151.101.70.132 80]
+```
+
+You may try to following:
+
+```
+sed -i -e 's/deb.debian.org/archive.debian.org/g' \
+       -e 's|security.debian.org|archive.debian.org/|g' \
+       -e '/stretch-updates/d' /etc/apt/sources.list
+```
