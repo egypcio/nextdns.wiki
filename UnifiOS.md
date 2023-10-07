@@ -37,7 +37,13 @@ If the installation fail, please the installer in debug mode and contact us at t
 sh -c 'DEBUG=1 sh -c "$(curl -sL https://nextdns.io/install)"'
 ```
 
-## Apt error
+## Content Filtering Conflict
+
+NextDNS CLI and the UDM **Content Filtering** feature are incompatible. If you want to use NextDNS CLI, please make sure Content Filtering is disabled.
+
+To disable Content Filtering, go to **Settings** > **Network**, then for each network, set the **Content Filtering** feature to `None`
+
+## APT Error
 
 If you get an apt error as follow:
 
