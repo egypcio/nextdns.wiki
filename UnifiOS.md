@@ -39,9 +39,11 @@ sh -c 'DEBUG=1 sh -c "$(curl -sL https://nextdns.io/install)"'
 
 ## Content Filtering Conflict
 
-NextDNS CLI and the UDM **Content Filtering** feature are incompatible. If you want to use NextDNS CLI, please make sure Content Filtering is disabled.
+NextDNS CLI and the UDM **Content Filtering** or the **Ad Blocking** features are incompatible. If you want to use NextDNS CLI, please make sure they are disabled.
 
 To disable Content Filtering, go to **Settings** > **Network**, then for each network, set the **Content Filtering** feature to `None`
+
+To disable Ad Blocking, go to **Settings** > **Application Firewall**. In the **General** tab, uncheck the Ad Blocking checkbox.
 
 ## APT Error
 
