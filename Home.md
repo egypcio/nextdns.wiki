@@ -102,4 +102,4 @@ For more commands:
 * [VyOS](Installer)
 * [Synology DiskStation Manager DSM](Synology-DSM)
 * [Synology Router Manager SRM](Synology-SRM)
-* [DD-WRT](DDWRT) (WIP)
+* [DD-WRT](DDWRT)
