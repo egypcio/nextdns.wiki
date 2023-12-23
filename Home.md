@@ -103,6 +103,3 @@ For more commands:
 * [Synology DiskStation Manager DSM](Synology-DSM)
 * [Synology Router Manager SRM](Synology-SRM)
 * [DD-WRT](DDWRT) (WIP)
-* Entware (WIP)
-* Tomato (soon)
-* QNAP (soon)
