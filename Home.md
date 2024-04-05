@@ -98,7 +98,7 @@ For more commands:
 * [AsusWRT-Merlin](AsusWRT-Merlin)
 * [pfSense](pfSense)
 * [Ubiquiti EdgeOS / USG](EdgeOS)
-* [Ubiquiti UnifiOS / UDM](UnifiOS)
+* [Ubiquiti UnifiOS / UDM Family / UXG Family](UnifiOS)
 * [VyOS](Installer)
 * [Synology DiskStation Manager DSM](Synology-DSM)
 * [Synology Router Manager SRM](Synology-SRM)
