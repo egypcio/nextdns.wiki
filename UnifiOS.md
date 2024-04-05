@@ -1,4 +1,4 @@
-Install instructions for Unifi Dream Machine (UDM) standard and pro routers.
+Install instructions for UDM and UXG families routers.
 
 # Install
 
