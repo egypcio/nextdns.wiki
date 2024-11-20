@@ -38,7 +38,7 @@ sudo nextdns install \
 For a router/server:
 ```
 sudo nextdns install \
-  -config <your config id> \
+  -profile <your profile id> \
   -report-client-info \
   -setup-router
 ```
