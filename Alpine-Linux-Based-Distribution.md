@@ -22,7 +22,7 @@ DEBUG=1 sh -c "$(wget -O- https://nextdns.io/install)"
 1. Install the binary:
 ```
 sudo wget -O /etc/apk/keys/nextdns.pub https://repo.nextdns.io/nextdns.pub
-echo https://repo.nextdns.io/apk | sudo tee /etc/apk/repositories >/dev/null
+echo https://repo.nextdns.io/apk | sudo tee -a /etc/apk/repositories >/dev/null
 sudo apk update
 sudo apk add nextdns
 ```
