@@ -73,8 +73,6 @@ For more commands:
 
 # Supported Platforms
 
-* [iOS](iOS)
-* [Android](Android)
 * [MacOS](MacOS)
 * [Windows](Windows)
 * [Redhat](RPM-Based-Distribution)
