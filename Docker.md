@@ -14,6 +14,6 @@ With this method, LAN clients will be seen by the CLI via their internal Docker 
 docker run -d —-network-host nextdns/nextdns run -listen=:53 -profile=abc123
 ```
 
-In this mode, LAN client will be seen with their own IP.
+In this mode, LAN clients will be seen with their own IP.
 
 You need to handle the launch of the Docker on system startup.
