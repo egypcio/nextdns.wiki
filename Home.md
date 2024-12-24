@@ -70,6 +70,7 @@ For more commands:
 * [Conditional Profile ID](Conditional-Profile)
 * [Split Horizon](Split-Horizon)
 * [DNSMasq Integration](DNSMasq-Integration)
+* [Configuration Management](Configuration)
 
 # Supported Platforms
 
