@@ -1,6 +1,6 @@
 ## Router
 
-When installed on a router, NextDNS can apply different profiles based on the LAN client by using conditional configuration parameters. The `-profile` parameter can be specified several times with different profile IDs and conditions. Conditions can be subnet prefixes or MAC addresses.
+When installed on a router, NextDNS can apply different profiles based on the LAN client by using conditional configuration parameters. The `-profile` parameter can be specified several times with different profile IDs and conditions. Conditions can be subnet prefixes, IPs or MAC addresses.
 
 If, for instance, we want:
 * Clients in the `10.0.4.0/24` subnet to have the `12345` profile
