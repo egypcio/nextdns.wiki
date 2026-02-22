@@ -27,7 +27,7 @@ When running on the local machine, a profile can be selected based on the active
 
 If for instance, we want:
 * Profile `12345` when user `bob` is logged and active
-* Profile `67890` when user `bob` is logged and active
+* Profile `67890` when user `alice` is logged and active
 * Profile `abcdef` when no user is logged and active
 
 The install command would be as follow:
