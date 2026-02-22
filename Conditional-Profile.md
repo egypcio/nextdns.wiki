@@ -23,7 +23,7 @@ appropriate changes to integrate with it.
 
 ## Host
 
-When running on the local machine, a profile can be selected based on the active user. This works on macOS and Windows only.
+When running on the local machine, a profile can be selected based on the active user. This works on macOS, Windows and Linux (systemd-logind) only.
 
 If for instance, we want:
 * Profile `12345` when user `bob` is logged and active
