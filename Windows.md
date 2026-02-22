@@ -7,14 +7,9 @@
 
 ## Manual (CLI) Install
 
-1. Download the windows binary for the [last revision](https://github.com/nextdns/nextdns/releases)
-2. Extract all files in above zip in C:\Program Files\NextDNS (create folder if required)
-3. Click on the Start menu, and type "cmd" and select "Run as administrator"
-4. Execute:
+1. Click on the Start menu, and type "cmd" and select "Run as administrator"
+2. Execute:
 ```
-C:\\Program Files\NextDNS\nextdns.exe install ^
-  -config <your config_id> ^
-  -report-client-info ^
-  -auto-activate
+PS C:\Users\rs> $f="$env:TEMP\n.ps1";iwr https://nextdns.io/install -OutFile $f;& $f
 ```
-_Note: replace `<your config_id>` by your configuration ID without the < and >_
+3. Follow the instructions
