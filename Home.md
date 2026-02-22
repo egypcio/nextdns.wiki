@@ -61,7 +61,7 @@ For more commands:
 * Multi upstream healthcheck / fallback.
 * [Conditional forwarder](Split-Horizon) selection based on domain.
 * [Conditional NextDNS Profile ID](Conditional-Profile) selection based on
-  client subnet prefix or MAC address.
+  client subnet prefix, IP, MAC address or active local user.
 * Auto detection of captive portals.
 
 # Advanced Usages
