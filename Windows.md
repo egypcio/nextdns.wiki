@@ -10,6 +10,6 @@
 1. Click on the Start menu, and type "cmd" and select "Run as administrator"
 2. Execute:
 ```
-PS C:\Users\rs> $f="$env:TEMP\n.ps1";iwr https://nextdns.io/install -OutFile $f;& $f
+$f="$env:TEMP\n.ps1";iwr https://nextdns.io/install -OutFile $f;& $f
 ```
 3. Follow the instructions
