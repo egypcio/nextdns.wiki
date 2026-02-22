@@ -8,9 +8,9 @@
 ## Manual (CLI) Install
 
 1. Download the windows binary for the [last revision](https://github.com/nextdns/nextdns/releases)
-2. Move it to a new directory `C:\\Program Files\NextDNS`
+2. Extract all files in above zip in C:\Program Files\NextDNS (create folder if required)
 3. Click on the Start menu, and type "cmd" and select "Run as administrator"
-3. Execute:
+4. Execute:
 ```
 C:\\Program Files\NextDNS\nextdns.exe install ^
   -config <your config_id> ^
