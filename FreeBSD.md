@@ -19,11 +19,20 @@ sh -c 'DEBUG=1 sh -c "$(curl -sL https://nextdns.io/install)"'
 
 # Manual Install
 
-1. Install from port:
-```
-cd /usr/ports/dns/nextdns
-make install
-```
+1. Install NextDNS binary
+
+  * Using the FreeBSD package
+
+    ```sh
+    # pkg install nextdns
+    ```
+
+  * Using the FreeBSD ports collection
+
+    ```sh
+    # cd /usr/ports/dns/nextdns
+    # make install
+    ```
 
 2. Configure NextDNS service
 
@@ -42,4 +51,3 @@ nextdns install \
   -report-client-info \
   -setup-router
 ```
-
