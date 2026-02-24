@@ -26,6 +26,7 @@ sh -c 'DEBUG=1 sh -c "$(curl -sL https://nextdns.io/install)"'
     ```sh
     # pkg install nextdns
     ```
+    > Read more about [Using pkg for Binary Package Management](https://docs.freebsd.org/en/books/handbook/ports/#pkgng-intro) on FreeBSD
 
   * Using the FreeBSD ports collection
 
@@ -33,6 +34,7 @@ sh -c 'DEBUG=1 sh -c "$(curl -sL https://nextdns.io/install)"'
     # cd /usr/ports/dns/nextdns
     # make install
     ```
+    > Read more about [Using the Ports Collection](https://docs.freebsd.org/en/books/handbook/ports/#ports-using) on FreeBSD
 
 2. Configure NextDNS service
 
